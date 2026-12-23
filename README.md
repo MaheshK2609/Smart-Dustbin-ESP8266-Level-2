@@ -1,4 +1,4 @@
-# Smart Dustbin using ESP8266 | Level 2
+<img width="1200" height="850" alt="timing-diagram" src="https://github.com/user-attachments/assets/5c0b5987-3589-4204-ade1-5a434a1baa91" /># Smart Dustbin using ESP8266 | Level 2
 
 **Embedded Systems & IoT: Timers and non-blocking code**
 
@@ -23,7 +23,8 @@ Neither version uses a blocking `delay()` in the main loop, but the Level 1 ultr
 - 2.2 kΩ and 3.3 kΩ resistors
 - Regulated 5 V supply, USB cable, jumper wires and breadboard
 
-![ESP8266 HC-SR04 wiring](docs/wiring-diagram.png)
+![ESP8266 HC-SR04 wiring](<img width="1200" height="700" alt="wiring-diagram" src="https://github.com/user-attachments/assets/8f97a8eb-f122-4936-ac4a-64c0dea37446" />
+)
 
 | HC-SR04 pin | Connection |
 | --- | --- |
@@ -36,7 +37,8 @@ Power the NodeMCU via USB and connect its GND to the sensor supply GND. The Echo
 
 ## Timing and working principle
 
-![Independent tasks and ultrasonic interrupt timing](docs/timing-diagram.png)
+![Independent tasks and ultrasonic interrupt timing](<img width="1200" height="850" alt="timing-diagram" src="https://github.com/user-attachments/assets/86fca6f2-d8b5-4d98-9468-0e243454ca00" />
+)
 
 | Operation | Timing | Method |
 | --- | --- | --- |
