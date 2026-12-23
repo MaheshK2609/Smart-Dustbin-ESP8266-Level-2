@@ -1,4 +1,4 @@
-<img width="1200" height="850" alt="timing-diagram" src="https://github.com/user-attachments/assets/5c0b5987-3589-4204-ade1-5a434a1baa91" /># Smart Dustbin using ESP8266 | Level 2
+# Smart Dustbin using ESP8266 | Level 2
 
 **Embedded Systems & IoT: Timers and non-blocking code**
 
